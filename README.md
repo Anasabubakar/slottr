@@ -696,7 +696,7 @@ following
 
 ### Obtaining Basecamp Client ID and Secret
 
-1. Visit the [37 Signals Integrations Dashboard](launchpad.37signals.com/integrations) and sign in.
+1. Visit the [37 Signals Integrations Dashboard](https://launchpad.37signals.com/integrations) and sign in.
 2. Register a new application by clicking the Register one now link.
 3. Fill in your company details.
 4. Select Basecamp 4 as the product to integrate with.
@@ -772,7 +772,7 @@ Even small improvements matter — thank you for helping us grow!
 
 ### Good First Issues
 
-We have a list of [help wanted](https://github.com/Anasabubakar/slottr/issues) that contain small features and bugs which have a relatively limited scope. This is a great place to get started, gain experience, and get familiar with our contribution process.
+We have a list of [beginner tasks](https://github.com/Anasabubakar/slottr/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) that contain small features and bugs which have a relatively limited scope. This is a great place to get started, gain experience, and get familiar with our contribution process.
 
 <!-- CONTRIBUTORS -->
 
