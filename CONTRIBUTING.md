@@ -1,5 +1,13 @@
 # Contributing to Slottr
 
+## Start here
+
+Make the booking flow predictable for hosts and guests across devices and time zones. [Pick a task](ROADMAP.md) and leave a short comment describing your approach. [@Anasabubakar](https://github.com/Anasabubakar) maintains this repository, reviews proposals and handles releases. For a larger change, agree on scope in an issue before writing code.
+
+Fork [Slottr](https://github.com/Anasabubakar/slottr), clone your fork and create a branch from the latest `main`. Open a focused pull request against `Anasabubakar/slottr:main`. Include the issue number, what changed, test results and any checks you couldn't run. Documentation changes can be verified by following the instructions and checking the links.
+
+Use fake guests. Remove booking links, real calendars, email addresses, tokens and database URLs. Follow [SECURITY.md](SECURITY.md) for private reports.
+
 > **Important:** Slottr is a community-driven, open-source fork of Cal.com. Contributions made here **do not** get merged into Cal.com's production service — Cal.com is now closed-source. This repo is maintained independently by the community under the MIT license.
 
 Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.

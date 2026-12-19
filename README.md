@@ -1,26 +1,35 @@
+<div align="center">
+
+<h1>Slottr</h1>
+
+<h3>Share your availability. Let guests pick a time.</h3>
+
+<p>A self-hosted scheduling platform for people who want to run their own booking pages. Independently maintained from the Cal.com codebase.</p>
+
+<p><a href="https://github.com/Anasabubakar/slottr/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Anasabubakar/slottr/ci.yml?branch=main&style=for-the-badge"></a> <a href="https://github.com/Anasabubakar/slottr/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/Anasabubakar/slottr?style=for-the-badge&color=26756b"></a> <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-7357bf?style=for-the-badge"></a></p>
+
+<p>Next.js · TypeScript · PostgreSQL</p>
+
+<p><a href="#getting-started"><b>Getting started</b></a> · <a href="#development">Development</a> · <a href="#deployment">Deployment</a> · <a href="#integrations">Integrations</a></p>
+
+<p align="center"><a href="CONTRIBUTING.md"><b>Contribute</b></a> · <a href="https://github.com/Anasabubakar/slottr/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22"><b>Good first issues</b></a> · <a href="ROADMAP.md"><b>Contributor roadmap</b></a> · <a href="SECURITY.md"><b>Security</b></a></p>
+
+</div>
+
 > [!WARNING]  
-> Use at your own risk. This is an independent, self-hosted scheduling platform, originally forked from Cal.com's open-source codebase. It is strictly recommended for personal, non-production use until you've reviewed and replaced the TODO placeholders throughout this repo (branding, legal pages, support contacts, etc). Self-hosting requires advanced knowledge of server administration, database management, and securing sensitive data. Proceed only if you are comfortable with these responsibilities.
+> Use a local test environment. This fork still has placeholder branding, support contacts and legal pages. Review those, server security and data handling before considering production use.
 
-<!-- PROJECT LOGO -->
-<p align="center">
-  <h3 align="center">Slottr</h3>
+## 🤝 Pick your first contribution
 
-  <p align="center">
-    An independent, open-source scheduling platform.
-    <br />
-    <a href="https://github.com/Anasabubakar/slottr"><strong>GitHub</strong></a>
-    <br />
-    <a href="https://github.com/Anasabubakar/slottr/issues">Issues</a>
-    &middot;
-    <a href="./CONTRIBUTING.md">Contributing</a>
-  </p>
-</p>
+Make the booking flow predictable for hosts and guests across devices and time zones.
 
-<p align="center">
-   <img src="https://img.shields.io/badge/license-MIT-purple" alt="License">
-</p>
+| Experience | A place to start |
+| --- | --- |
+| Beginner | [Write a first booking walkthrough for local development](https://github.com/Anasabubakar/slottr/issues/16) |
+| Intermediate | [Improve keyboard focus on the booking calendar](https://github.com/Anasabubakar/slottr/issues/20) |
+| Advanced | [Exercise simultaneous booking requests for one slot](https://github.com/Anasabubakar/slottr/issues/25) |
 
-<!-- ABOUT THE PROJECT -->
+Check the issue is open, leave a comment and follow the [contributor guide](CONTRIBUTING.md). See [all ten starting points](ROADMAP.md) or [browse open issues](https://github.com/Anasabubakar/slottr/issues).
 
 ## About Slottr
 
@@ -56,9 +65,9 @@ To get a local copy up and running, please follow these simple steps.
 
 Here’s what you need to run Slottr.
 
-- Node.js (Version: >=18.x)
+- Node.js 22
 - PostgreSQL (Version: >=13.x)
-- Yarn _(recommended)_
+- Yarn 4.12.0 via `corepack enable`
 
 > If you want to enable any of the available integrations, you may want to obtain additional credentials for each one. More details on this can be found below under the [integrations section](#integrations).
 
@@ -78,13 +87,14 @@ Here’s what you need to run Slottr.
 2. Go to the project folder
 
    ```sh
-   cd cal.diy
+   cd slottr
    ```
 
 3. Install packages with yarn
 
    ```sh
-   yarn
+   corepack enable
+   yarn install --immutable
    ```
 
 4. Set up your `.env` file
@@ -343,7 +353,7 @@ Executable doesn't exist at /Users/alice/Library/Caches/ms-playwright/chromium-1
 
 ### Docker
 
-TODO: publish your own Docker image and update this link (was previously DockerHub at calcom/cal.diy). Until then, build the image locally with the `Dockerfile` in this repo — see the Docker Compose steps below.
+Build a local image from the included Dockerfile using the Compose steps below.
 
 #### Requirements
 
@@ -362,7 +372,7 @@ Note: `docker compose` without the hyphen is now the primary method of using doc
 2. Change into the directory
 
    ```bash
-   cd cal.diy
+   cd slottr
    ```
 
 3. Prepare your configuration: Rename `.env.example` to `.env` and then update `.env`
@@ -487,7 +497,7 @@ Note: `docker compose` without the hyphen is now the primary method of using doc
 2. Change into the directory
 
    ```bash
-   cd cal.diy
+   cd slottr
    ```
 
 3. Rename `.env.example` to `.env` and then update `.env`
@@ -601,7 +611,7 @@ docker-calcom-1  | @calcom/web:start:   message: 'request to http://testing.loca
 docker-calcom-1  | @calcom/web:start: }
 ```
 
-TODO: The one-click deploy buttons for Railway, Northflank, Vercel, Render, and Elestio were removed here because they pointed to Cal.com/Cal.diy's own templates and repos, which would deploy the wrong codebase. Once this project has its own repository and (optionally) platform templates, add fresh deploy buttons pointing at https://github.com/Anasabubakar/slottr.
+Use this repository for deployments. Upstream templates point at a different codebase.
 
 Currently Vercel Pro Plan is required to be able to Deploy this application with Vercel, due to limitations on the number of serverless functions on the free plan.
 
