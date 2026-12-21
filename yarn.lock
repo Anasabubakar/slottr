@@ -2933,7 +2933,7 @@ __metadata:
     "@types/express": "npm:4.17.21"
     class-transformer: "npm:0.5.1"
     class-validator: "npm:0.14.3"
-    libphonenumber-js: "npm:1.12.38"
+    libphonenumber-js: "npm:1.13.13"
     luxon: "npm:3.4.4"
     zod: "npm:3.25.76"
   languageName: unknown
@@ -3420,7 +3420,7 @@ __metadata:
     jotai: "npm:2.12.2"
     jsdom: "npm:22.0.0"
     kbar: "npm:0.1.0-beta.36"
-    libphonenumber-js: "npm:^1.12.38"
+    libphonenumber-js: "npm:^1.13.13"
     lodash: "npm:4.18.1"
     markdown-it: "npm:14.1.1"
     md5: "npm:2.3.0"
@@ -28671,17 +28671,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"libphonenumber-js@npm:1.12.38":
-  version: 1.12.38
-  resolution: "libphonenumber-js@npm:1.12.38"
-  checksum: 10/98e5a254190cda80f4aad7afe2a6e3ad4ce651cfc2f6fff8b8e31e6ab8c3ddceb2605ea03a217aaa9fbcd8898663a76763e3c89f61d975b968e2d8b37693ea63
+"libphonenumber-js@npm:1.13.13":
+  version: 1.13.13
+  resolution: "libphonenumber-js@npm:1.13.13"
+  checksum: 10/740b9a30a0ef1c4951a324ba9c603303ddd75c5cf6fbfc305897fd14503692ea983da90ca12b6a0bf55dce9b8152576f514c0049b633807c7f9472a82ab07484
   languageName: node
   linkType: hard
 
-"libphonenumber-js@patch:libphonenumber-js@1.12.38#./.yarn/patches/libphonenumber-js+1.12.38.patch::locator=slottr-monorepo%40workspace%3A.":
-  version: 1.12.38
-  resolution: "libphonenumber-js@patch:libphonenumber-js@npm%3A1.12.38#./.yarn/patches/libphonenumber-js+1.12.38.patch::version=1.12.38&hash=18a67d&locator=slottr-monorepo%40workspace%3A."
-  checksum: 10/707404eda471b34d6441b5f9f3a75fdf5da8b8329900c17790ea91cc7db6f90db62dbb5ad561e2d9d0df942dea633f91eca4d6382f1833cbbf1f354be9437ff5
+"libphonenumber-js@patch:libphonenumber-js@1.13.13#./.yarn/patches/libphonenumber-js+1.12.38.patch::locator=slottr-monorepo%40workspace%3A.":
+  version: 1.13.13
+  resolution: "libphonenumber-js@patch:libphonenumber-js@npm%3A1.13.13#./.yarn/patches/libphonenumber-js+1.12.38.patch::version=1.13.13&hash=18a67d&locator=slottr-monorepo%40workspace%3A."
+  checksum: 10/e8da29177ca37a87ca1a45dfddb5a2accfec2420b0c137560735a4e70d581c4726ad59aa2c074857bba3db5f7297e821a30ab6def442d2ec3ddb492a799909fb
   languageName: node
   linkType: hard
 

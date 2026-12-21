@@ -101,7 +101,7 @@
     "jotai": "2.12.2",
     "jsdom": "22.0.0",
     "kbar": "0.1.0-beta.36",
-    "libphonenumber-js": "^1.12.38",
+    "libphonenumber-js": "^1.13.13",
     "lodash": "4.18.1",
     "markdown-it": "14.1.1",
     "md5": "2.3.0",
